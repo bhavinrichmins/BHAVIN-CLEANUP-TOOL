@@ -110,6 +110,6 @@ Every bit of support helps improve the project!
 
 ### ❤️ Developed by Bhavin Patel
 
-**BHAVIN CLEANUP TOOL V1.0.3 -- Simplify Windows. Manage Smarter.**
+**BHAVIN CLEANUP TOOL V1.0 -- Simplify Windows. Manage Smarter.**
 
 Thank you for using BHAVIN TOOL PRO! 🚀
